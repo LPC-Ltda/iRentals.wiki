@@ -2,7 +2,7 @@
 
 ####Bienvenido a la documentación en línea de iRental's!
 
-_iRental's_ Es una comunidad de empresas propietarias de parques de maquinaria cuyo propósito es mejorar el nivel de ocupación de cada parque a través del arriendo entre empresas de la comunidad.
+_iRental's_ Es una comunidad de empresas propietarias de parques de maquinaria cuyo propósito es mejorar el nivel de ocupación de cada parque a través del arriendo de máquinas entre empresas de la comunidad.
 
 * [Invitación a la comunidad](https://github.com/LPC-RoR/maqApp/wiki/Invitaci%C3%B3n-a-la-comunidad)<br>
 * [Condiciones Generales de la Comunidad](https://github.com/LPC-RoR/maqApp/wiki/Condiciones-Generales-de-la-Comunidad)<br>
