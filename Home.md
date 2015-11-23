@@ -20,4 +20,4 @@ _iRental's_ Es una comunidad de empresas propietarias de parques de maquinaria c
 * [Creación de máquinas y asignación de tarifas](https://github.com/LPC-RoR/maqApp/wiki/Creaci%C3%B3n-de-m%C3%A1quinas-y-asignaci%C3%B3n-de-tarifas)<br>
 * [Máquinas disponibles y los proyectos de una empresa](https://github.com/LPC-RoR/maqApp/wiki/Maquinas-disponibles-y-los-proyectos-de-una-empresa)<br>
 
-| [iRental's](www.irentals.cl) |
+| [iRental's](http://www.irentals.cl) |
