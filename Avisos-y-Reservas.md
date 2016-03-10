@@ -7,4 +7,4 @@ El _taller_ de cada empresa podrá publicar _avisos_ de _arriendo/venta_ ofrecie
 1. [CONTACTO DIRECTO] irental's notificará a ambos administradores la reserva, con el fin de que las empresas se pongan en contacto directamente para afinar los detalles.
 1. [APROBACIÓN/RECHAZO] EL taller propietario de la máquina podrá en función del éxito del trato directo aprobar o rechazar la reserva.
 
-| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) |
+| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) | [Pedidos y Ofertas](https://github.com/LPC-Ltda/iRentals/wiki/Pedidos-y-Ofertas) |
