@@ -31,4 +31,4 @@ Tras completarse este procedimiento, irental's creará todas las dependencias ne
 
 Dentro de la aplicación, el administrador podrá completar la información de la empresa en el perfil de la misma.
 
-| [www.irentals.cl](http://www.irentals.cl) | [Home](https://github.com/LPC-Ltda/iRentals/wiki) | [Registro irental's](http://www.irentals.cl/users/sign_up) | [Completar Perfil Empresa](https://github.com/LPC-Ltda/iRentals/wiki/Completar-el-perfil-de-la-nueva-empresa) |
+| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) | [Registro irental's](http://www.irentals.cl/users/sign_up) | [Completar Perfil Empresa](https://github.com/LPC-Ltda/iRentals/wiki/Completar-el-perfil-de-la-nueva-empresa) |
