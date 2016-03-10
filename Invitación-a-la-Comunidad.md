@@ -8,7 +8,7 @@ Los requisitos de incorporación son los siguientes:
 * Aceptar las _[Condiciones Generales de la Comunidad](https://github.com/LPC-Ltda/iRentals/wiki/Condiciones-Generales)_.
 * Participar en el Comité de administración.
 
-Una descripción general del proyecto está disponible en [Características Generales](https://github.com/LPC-RoR/maqApp/wiki/Caracter%C3%ADsticas-Generales).
+Una descripción general del proyecto está disponible en [Características Generales](https://github.com/LPC-Ltda/iRentals/wiki/Caracter%C3%ADsticas-Generales).
 
 Bienvenidos!
 
