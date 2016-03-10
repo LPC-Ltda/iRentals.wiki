@@ -6,7 +6,7 @@ _irental's_ es una comunidad cerrada de parques de maquinaria que promueve el ar
 
 ####Política de admisión y Condiciones Generales
 
-Los nuevos miembros son invitados directamente por alguno de los socios gestores. La normativa que rige la convivencia de sus miembros está definida en el documento _Condiciones Generales de la Comunidad_.
+Los nuevos miembros son invitados directamente por alguno de los socios gestores. La normativa que rige la convivencia de sus miembros está definida en el documento [Características Generales](https://github.com/LPC-Ltda/iRentals/wiki/Condiciones-Generales)
 
 ####Empresas y Consorcios
 
