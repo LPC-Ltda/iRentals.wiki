@@ -14,11 +14,11 @@ _irental's_ Es una comunidad de empresas propietarias de parques de maquinaria c
 * [Usuario Taller](https://github.com/LPC-Ltda/iRentals/wiki/Usuario-Taller)<br>
 * [Usuario Obra](https://github.com/LPC-Ltda/iRentals/wiki/Usuario-Obra)<br>
 * [Menú Principal](https://github.com/LPC-Ltda/iRentals/wiki/Men%C3%BA-Principal)<br>
+* [Avisos y Reservas](https://github.com/LPC-Ltda/iRentals/wiki/Avisos-y-Reservas)<br>
 * [Pedidos y Ofertas](https://github.com/LPC-Ltda/iRentals/wiki/Pedidos-y-Ofertas)<br>
 
 ####Tutoriales
 
-* [Tarifas](https://github.com/LPC-RoR/maqApp/wiki/Tarifas)<br>
 * [Creación de máquinas y asignación de tarifas](https://github.com/LPC-RoR/maqApp/wiki/Creaci%C3%B3n-de-m%C3%A1quinas-y-asignaci%C3%B3n-de-tarifas)<br>
 * [Máquinas disponibles y los proyectos de una empresa](https://github.com/LPC-RoR/maqApp/wiki/Maquinas-disponibles-y-los-proyectos-de-una-empresa)<br>
 
