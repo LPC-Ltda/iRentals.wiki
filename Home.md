@@ -5,7 +5,7 @@
 _irental's_ Es una comunidad de empresas propietarias de parques de maquinaria cuyo propósito es mejorar el nivel de ocupación de cada parque a través del arriendo entre empresas de la comunidad.
 
 * [Invitación a la comunidad](https://github.com/LPC-Ltda/iRentals/wiki/Invitaci%C3%B3n-a-la-Comunidad)<br>
-* [Condiciones Generales de la Comunidad](https://github.com/LPC-RoR/maqApp/wiki/Condiciones-Generales-de-la-Comunidad)<br>
+* [Condiciones Generales de la Comunidad](https://github.com/LPC-Ltda/iRentals/wiki/Condiciones-Generales)<br>
 * [Características generales](https://github.com/LPC-RoR/maqApp/wiki/Caracter%C3%ADsticas-Generales)<br>
 * [Nueva empresa](https://github.com/LPC-RoR/maqApp/wiki/Registre-una-nueva-empresa)<br>
 * [Completar pefil de Empresa](https://github.com/LPC-RoR/maqApp/wiki/Completar-Perfil-de-Empresa)<br>
