@@ -1,8 +1,8 @@
 ![Icono irentals](https://github.com/LPC-RoR/maqApp/blob/master/irental.gif)
 
-_Sólo el usuario administrador de la empresa tiene acceso al parfil de la empresa!_
+##Sólo el usuario _administrador de la empresa_ tiene acceso al perfil de la empresa!
 
-Se accede a través del un boton en el menú que aparece sólo para el administrador del sistema.
+Se accede a través del un boton en el menú principal que aparece sólo para el _administrador del sistema_.
 ![Boton Perfil Empresa](https://github.com/LPC-RoR/maqApp/blob/master/boton-perfil-empresa.gif)
 
 ![Perfil Empresa](https://github.com/LPC-RoR/maqApp/blob/master/perfil-empresa.gif)
