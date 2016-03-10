@@ -61,4 +61,4 @@ algunas de estas estructuras son comunes para toda la comunidad, el propósito e
 
 Cada empresa cuenta con sus propias tarifas, las que puede definir con absoluta independencia y sin restricciones. Una máquina puede tener más de una tarifa asociada.
 
-| [www.irentals.cl](http://www.maqapp.cl) | [Home](https://github.com/LPC-Ltda/iRentals/wiki) |
+| [www.irentals.cl](http://www.maqapp.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) |
