@@ -30,4 +30,4 @@ Hasta este punto irental's sólo ha creado un registro para el nuevo usuario, el
 
 Tras completarse este procedimiento, irental's creará las dependencias para el nuevo usuario.
 
-| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) | [Registro iRental's](http://www.maqapp.cl/users/sign_up) |
+| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) | [Registro iRental's](http://www.maqapp.cl/users/sign_up) | [Usuario Administrador](https://github.com/LPC-Ltda/iRentals/wiki/Usuario-Administrador-de-la-empresa) |
