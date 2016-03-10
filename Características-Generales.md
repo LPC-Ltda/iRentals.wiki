@@ -12,9 +12,11 @@ Los nuevos miembros son invitados directamente por alguno de los socios gestores
 
 Pueden ser miembros de _Irental's_, _empresas_ propietarias de parques de maquinarias y _consorcios_ cuyas empresas formen parte de la comunidad.
 
-####Taller vs Obras
+####Usuarios: Administrador, Taller y Obras
 
-En una primera clasiicación, _irental's_ diferencia usuarios de _taller_ de los de _obras_. Por ello, en los sucesivo nos encontraremos con advertencias que declararán que se trata funcionalidad disponible para un tipo de usuario en particular, o para ambos.
+* _Administrador_: Cada empresa tiene sólo un usuario con este perfil. El usuario que registra una empresa queda por defecto defnido como su _usuario administrador_.
+* _Taller_: Se refiere a los usuarios que tienen funciones propias del taller de una empresa de la comunidad.
+* _Obras_: Se refiere a los usuarios que tienen funciones propias de las obras de la empresa.
 
 ####Información pública, de la comunidad, controlada y local
 
