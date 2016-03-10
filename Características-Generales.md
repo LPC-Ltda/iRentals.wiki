@@ -10,7 +10,7 @@ Los nuevos miembros son invitados directamente por alguno de los socios gestores
 
 ####Empresas y Consorcios
 
-_irental's_ cuenta con un miembros tipo _consorcio_, el único requisito es que las empresas en consorcio deben ser miembros de la la comunidad.
+Pueden ser miembros de _Irental's_, _empresas_ propietarias de parques de maquinarias y _consorcios_ cuyas empresas formen parte de la comunidad.
 
 ####Taller vs Obras
 
