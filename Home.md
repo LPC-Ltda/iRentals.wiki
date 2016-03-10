@@ -2,7 +2,7 @@
 
 ####Bienvenido a la documentación en línea de Irental's!
 
-_irental's_ Es una comunidad de empresas propietarias de parques de maquinaria cuyo propósito es mejorar el nivel de ocupación de cada parque a través del arriendo entre empresas de la comunidad.
+_Irental's_ Es una comunidad de empresas propietarias de parques de maquinaria cuyo propósito es mejorar el nivel de ocupación de cada parque promoviendo el arriendo entre empresas de la comunidad.
 
 * [Invitación a la comunidad](https://github.com/LPC-Ltda/iRentals/wiki/Invitaci%C3%B3n-a-la-Comunidad)<br>
 * [Condiciones Generales de la Comunidad](https://github.com/LPC-Ltda/iRentals/wiki/Condiciones-Generales)<br>
@@ -19,7 +19,8 @@ _irental's_ Es una comunidad de empresas propietarias de parques de maquinaria c
 
 ####Tutoriales
 
-* [Creación de máquinas y asignación de tarifas](https://github.com/LPC-RoR/maqApp/wiki/Creaci%C3%B3n-de-m%C3%A1quinas-y-asignaci%C3%B3n-de-tarifas)<br>
-* [Máquinas disponibles y los proyectos de una empresa](https://github.com/LPC-RoR/maqApp/wiki/Maquinas-disponibles-y-los-proyectos-de-una-empresa)<br>
+* [Tutorial Usuario Administración](https://github.com/LPC-RoR/maqApp/wiki/Creaci%C3%B3n-de-m%C3%A1quinas-y-asignaci%C3%B3n-de-tarifas)<br>
+* [Tutorial Usuario Taller](https://github.com/LPC-RoR/maqApp/wiki/Maquinas-disponibles-y-los-proyectos-de-una-empresa)<br>
+* [Tutorial Usuario Obra](https://github.com/LPC-RoR/maqApp/wiki/Maquinas-disponibles-y-los-proyectos-de-una-empresa)<br>
 
 | [www.irentals.cl](http://www.irentals.cl) |
