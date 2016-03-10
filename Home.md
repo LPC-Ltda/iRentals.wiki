@@ -13,7 +13,7 @@ _irental's_ Es una comunidad de empresas propietarias de parques de maquinaria c
 * [Usuario Administrador de la empresa](https://github.com/LPC-Ltda/iRentals/wiki/Usuario-Administrador-de-la-empresa)<br>
 * [Usuario Taller](https://github.com/LPC-Ltda/iRentals/wiki/Usuario-Taller)<br>
 * [Usuario Obra](https://github.com/LPC-Ltda/iRentals/wiki/Usuario-Obra)<br>
-* [Menú Principal](https://github.com/LPC-RoR/maqApp/wiki/Menu-Principal)<br>
+* [Menú Principal](https://github.com/LPC-Ltda/iRentals/wiki/Men%C3%BA-Principal)<br>
 
 ####Tutoriales
 
