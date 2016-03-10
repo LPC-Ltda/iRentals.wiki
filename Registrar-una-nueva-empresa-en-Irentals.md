@@ -6,7 +6,7 @@ Para acceder al registro de irental's presione el link _Registro_ que se encuent
 
 ####01: llenado del formulario de registro
 
-1. **email** : en este campo se debe ingresar el email del administrador de la nueva empresa. Irental's enviará un correo de verificación a esta dirección como parte del proceso de registro por lo que debe ser un correo operativo.
+1. **email** : en este campo se debe ingresar el email del administrador de la nueva empresa. _Irental's_ enviará un correo de verificación a esta dirección como parte del proceso de registro por lo que debe ser un correo operativo.
 1. **empresa** : aquí se debe ingresar un identificador para la empresa que se está registrando. irental's verificará la unicidad de este identificador, se solicitará cambiarlo si el identificador ya ha sido utilizado.
 1. **seleccione acción de registro** : en este selector se debe elegir la opción _Generar nueva empresa_.
 1. **contraseña** : en este campo se debe ingresar la contraseña del usuario administrador de la empresa.
