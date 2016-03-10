@@ -9,4 +9,4 @@ Las _obras_ de cada empresa deberán publicar _pedidos_ de máquinas para defini
 1. [CONTACTO DIRECTO] En este caso también se considera que las empresas se contacten directamente para negociar los detalles del trato.
 1. [APROBACION/RECHAZO] La obra que publicó el _pedido_ podrá finalmente _aprobar/rechazar_ las distintas ofertas recibidas.
 
-| [www.irentals.cl](http://www.irentals.cl) | [Home](https://github.com/LPC-RoR/maqApp/wiki) |
+| [www.irentals.cl](http://www.irentals.cl) | [Home](https://github.com/LPC-Ltda/iRentals/wiki) |
