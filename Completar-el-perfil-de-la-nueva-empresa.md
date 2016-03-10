@@ -21,4 +21,4 @@ Revisaremos el formulario de arriba a abajo e izquierda a derecha:
 
 Los cambios realizados en el perfil se aplican inmediatamente a todas las sesiones activas.
 
-| [www.irentals.cl](http://www.irentals.cl) | [Home](https://github.com/LPC-RoR/maqApp/wiki) |
+| [www.irentals.cl](http://www.irentals.cl) | [Home](| [Home](https://github.com/LPC-Ltda/iRentals/wiki) ) |
