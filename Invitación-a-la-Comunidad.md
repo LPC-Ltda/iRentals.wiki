@@ -14,4 +14,4 @@ Bienvenidos!
 
 _Equipo iRentals_
 
-| [www.irentals.cl](http://www.irentals.cl) | [Home](https://github.com/LPC-RoR/maqApp/wiki) |
+| [www.irentals.cl](http://www.irentals.cl) | [Home](https://github.com/LPC-Ltda/iRentals/wiki) |
