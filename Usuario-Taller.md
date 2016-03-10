@@ -6,4 +6,4 @@ Las responsabilidades de un usuario de taller son las siguientes:
 1. _Publicación de avisos_: son responsables de la publicación de avisos de arriendo/venta en la comunidad, cuando corresponda.
 1. _Publicación de ofertas_: son responsables de la publicación de ofertas para responder a pedidos internos o de la comunidad cuando corresonda.
 
-| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) |
+| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) | [Usuario Obra](https://github.com/LPC-Ltda/iRentals/wiki/Usuario-Obra) |
