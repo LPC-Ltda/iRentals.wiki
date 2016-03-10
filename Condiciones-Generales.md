@@ -2,4 +2,4 @@
 
 ...
 
-| [www.irentals.cl](http://www.irentals.cl) | [Home](https://github.com/LPC-Ltda/iRentals/wiki) |
+| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) |
