@@ -42,4 +42,4 @@ Aquí se administra la información general del usuario.
 
 En contenido que despliega cada opción del menú, así como la funcionalidad asociada, se ajusta al perfil del usuario activo, por ejemplo, si un usuario tiene acceso a sólo un proyecto, sólo vera información asociada a ese proyecto en el ítem _Proyectos_.
 
-| [www.irentals.cl](http://www.irentals.cl) | [Home](https://github.com/LPC-Ltda/iRentals/wiki) |
+| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) |
