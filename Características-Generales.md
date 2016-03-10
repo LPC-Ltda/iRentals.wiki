@@ -18,6 +18,12 @@ Pueden ser miembros de _Irental's_, _empresas_ propietarias de parques de maquin
 * _Taller_: Se refiere a los usuarios que tienen funciones propias del taller de una empresa de la comunidad.
 * _Obras_: Se refiere a los usuarios que tienen funciones propias de las obras de la empresa.
 
+####Usuarios: locales vs irentals
+
+Aplicable sólo a usuarios _taller_ y _obra_: sólo los usuarios _irentals_ pueden publicar información de sus empresas o realizar ofertas/reservas en la comunidad.
+
+Los usuarios _locales_ pueden preparar _avisos_ y _pedidos_, los que son almacenados en una carpeta _aprobación_ donde los usuarios _irentals_ pueden autorizarlos finalmente.
+
 ####Información pública, de la comunidad, controlada y local
 
 * _Información pública_ es aquella a la cual se puede acceder a través de _www.irentals.cl_ sin necesidad de ser un usuario registrado. En esta categoría los avisos publicados y sus tarifas asociadas.
@@ -41,10 +47,6 @@ El taller de cada empresa puede publicar avisos de _arriendo_ o _venta_ de máqu
 Cada obra de una empresa puede publicar un _pedido_ que establece su requerimiento de máquinas, este requerimiento tiene como primer destinatario el taller de su empresa. Si el taller no puede cubrir el _pedido_ en su totalidad podrá publicar la diferencia no cubierta enla comunidad.
 
 En el caso de la obra de un _consorcio_ el pedido llega simultáneamente a los talleres de las empresas que conforman el consorcio. La obra elige maquinas de las ofertas que ambos talleres le hacen.
-
-####Usuarios locales e irentals
-
-Ya mencionamos que _irental's_ cuenta con dos tipos de usuario: _taller_ y _obra_. Una segunda clasificación determina si un usuario puede o no publicar o modificar información en la comunidad. De esta forma un usuario _local_ puede, por ejemplo, publicar un aviso, pero este quedará en un estado _pendiente de aprobación_, en espera que un usuario _irentals_ lo autorice.
 
 ####Estructuras de Administración del parque de máquinas
 
