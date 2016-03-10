@@ -26,40 +26,31 @@ Los usuarios _locales_ pueden preparar _avisos_ y _pedidos_, los que son almacen
 
 ####Información pública, de la comunidad, controlada y local
 
-* _Información pública_ es aquella a la cual se puede acceder a través de _www.irentals.cl_ sin necesidad de ser un usuario registrado. En esta categoría los avisos publicados y sus tarifas asociadas.
+* _Información pública_: es aquella a la cual se puede acceder a través de _www.irentals.cl_ sin necesidad de ser un usuario registrado. En esta categoría están _todos los avisos publicados_ y sus _tarifas asociadas_.
 
-* _Información de la comunidad_ es aquella que pueden ver todos los usuarios registrados de _irental's_ sin excepción. En esta categoría está por ejemplo el documento _Contrato de arriendo tipo_ de cada empresa miembro.
+* _Información de la comunidad_: es aquella que pueden ver todos los usuarios registrados de _Irental's_ sin excepción. En esta categoría están por ejemplo: el documento _Contrato de arriendo tipo_ de cada empresa, los _pedidos_ en estado -Publicación General_, las _ofertas_ que se hacen a un _pedido_ una vez cerrado.
 
-* _Información controlada_ es aquella que puede ser vista por un grupo específico de miembros de la comunidad. Esta condición está disponible para la publicación de _pedidos_.
+* _Información controlada_: es aquella que puede ser vista por un grupo específico de miembros de la comunidad. Esta condición está disponible para la publicación de _pedidos_.
 
 * _Información local, es aquella que puede ser vista solo por usuarios de la misma empresa, en el entendido de que cuentan con los permisos necesarios para ello.
 
 ####Parques de Maquinaria
 
-_irental's_ cuenta con funcionalidad que le permite a cada empresa administrar el estado de su parque completo de maquinas y sus tarifas asociadas.
+Las máquinas de una empresa son clasificadas según la siguiente estructuras:
+* Familia | Subfamilia | Tipo | Modelo
+* Subfamilia | Tarifa
+* Marca | Modelo
+* Proyecto (sólo si ha sido asignada a un proyecto
 
-####Avisos
+Algunas de estas estructuras son comúnes para toda la comunidad: _familia_, _subfamilia_, _tipo_, _marca_, _modelo_. Otras son específicas de cada empresa: _tarifas_ y _proyectos_.
 
-El taller de cada empresa puede publicar avisos de _arriendo_ o _venta_ de máquinas de su parque de maquinaria.
+####Avisos y Reservas
 
-####Pedidos
+El taller de cada empresa puede publicar avisos de _arriendo_ o _venta_ de máquinas de su parque de maquinaria. Los usuarios de la comunidad con perfil para ello pueden generar una _reserva asociada_.
 
-Cada obra de una empresa puede publicar un _pedido_ que establece su requerimiento de máquinas, este requerimiento tiene como primer destinatario el taller de su empresa. Si el taller no puede cubrir el _pedido_ en su totalidad podrá publicar la diferencia no cubierta enla comunidad.
+####Pedidos y Ofertas
 
-En el caso de la obra de un _consorcio_ el pedido llega simultáneamente a los talleres de las empresas que conforman el consorcio. La obra elige maquinas de las ofertas que ambos talleres le hacen.
-
-####Estructuras de Administración del parque de máquinas
-
-Cada máquina del parque de una empresa estará caracterizada por una estructura que contiene, entre otras categorías:
-
-* Familia
-* SubFamilia
-* Marca
-* Modelo
-* Tipo
-* Proyecto
-
-algunas de estas estructuras son comunes para toda la comunidad, el propósito es facilitar la emisión de informes cmparativos.
+Las obras de cada empresa publicarán _pedidos_ para establecer su requerimiento de máquinas. En empresas dueñas de sus parques, estos _pedidos_ tendrán como primer destinatario su taller. En el caso de los _consorcios_, el pedido es recibido por los talleres de las empresas que lo conforman simultaneamente. Los talleres pueden realizar ofertas a los pedidos recibidos.
 
 ####Tarifas
 
