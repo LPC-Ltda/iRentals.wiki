@@ -14,4 +14,4 @@ Bienvenidos!
 
 _Equipo iRentals_
 
-| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) |
+| [www.irentals.cl](http://www.irentals.cl) | [wiki](https://github.com/LPC-Ltda/iRentals/wiki) | [Condiciones Generales](https://github.com/LPC-Ltda/iRentals/wiki/Condiciones-Generales) |
